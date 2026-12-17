@@ -1,25 +1,28 @@
-# Midnight Pantry Rescue Recipe Cards
-
 [![make.fun](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9)
 [![Rank](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/rizalarkana77/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9)
 [![Reward](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/rizalarkana77/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9)
 
-Entry for the [Midnight Pantry Rescue Recipe Cards](https://make.fun/bounty/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9) competition on make.fun.
+# Midnight Pantry Rescue Recipe Cards
 
-A 928-character midnight rescue card: crispy chickpea and egg
-rice from leftover rice, a tin of chickpeas and pantry spices,
-with exact ratios, a four-step method a tired cook can follow in
-one pass, and the pro tip that makes it crunch — dry chickpeas
-and an undisturbed rice crust.
+An original entry for the make.fun competition
+[u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9](https://make.fun/bounty/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9):
+a single Python program that prints one midnight pantry rescue recipe
+card — a crispy chickpea skillet over couscous with a tahini drizzle,
+built entirely from shelf-stable staples.
 
-## Run
+The card is deliberately compact (600–950 characters of output,
+multi-line) and complete enough to cook from at 2 a.m.: a pantry-raid
+ingredient list with exact ratios, a seven-step method with timings,
+and one pro tip about why dry chickpeas in a hot, uncrowded pan crisp
+instead of steam. No dependencies beyond the Python standard library.
 
-```sh
-python3 main.py   # writes /output/entry.txt
+## Run it
+
+```bash
+python3 main.py
 ```
 
-`main.py` (Python 3, standard library only) writes the card
-exactly as judged, every run.
+That prints the full recipe card to your terminal.
 
 ## License
 

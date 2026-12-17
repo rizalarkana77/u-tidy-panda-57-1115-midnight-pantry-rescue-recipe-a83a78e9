@@ -1,34 +1,50 @@
 #!/usr/bin/env python3
-"""Write the midnight pantry rescue recipe card to /output/entry.txt."""
-import os
+"""Midnight Pantry Rescue Recipe Cards.
 
-CARD = """MIDNIGHT PANTRY RESCUE: CRISPY CHICKPEA & EGG RICE (1 serving, 12 min)
+Prints one original rescue recipe card built entirely from shelf-stable
+pantry staples: ingredients with exact ratios, a step-by-step method,
+and one pro tip. No dependencies; just run it.
 
-INGREDIENTS
-- 150 g leftover cooked rice (or 75 g dry + 110 ml water)
-- 120 g canned chickpeas, drained, liquid saved
-- 1 egg; 1 tbsp oil; 1 tsp soy sauce; 1 tsp vinegar; 1 tsp sugar
-- 1/2 tsp smoked paprika; 1/4 tsp each cumin, garlic powder,
-  chilli flakes and salt
-
-METHOD
-1. Pat chickpeas dry. Fry in oil, medium-high, 5 min, shaking
-   twice, till edges crisp. Add spices + salt for last 30 sec.
-2. Push aside; add rice + 2 tbsp chickpea liquid. Press flat,
-   leave 2 min for a crust, then toss 1 min.
-3. Stir in soy, vinegar, sugar. Taste: it should be salty-tangy.
-4. Fry egg in same pan 2 min, white set, yolk runny. Lay on top;
-   the yolk is your sauce.
-
-PRO TIP: Dry chickpeas and an undisturbed rice crust are the
-whole trick — wet chickpeas steam, early stirring kills crunch.
-Swap chickpeas for 120 g canned beans or frozen peas if needed.
+Usage:
+    python3 main.py
 """
 
-def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(CARD)
+CARD = """\
+========================================
+ MIDNIGHT PANTRY RESCUE: CHICKPEA PAN
+ One pan - 15 min - serves 1
+========================================
+PANTRY RAID (exact ratios)
+ 240 g canned chickpeas : 2 tbsp oil
+ 1 tsp paprika : 1/2 tsp garlic powder
+ 1/2 tsp cumin : 1/4 tsp chili flakes
+ 3/4 tsp salt : 1 tsp lemon or vinegar
+ 60 g couscous : 90 ml boiling water
+ 1 tbsp tahini : 2 tbsp warm water
+
+METHOD
+ 1. Drain chickpeas; pat dry.
+ 2. Heat oil, medium-high, 2 min.
+ 3. One layer; fry untouched 4 min
+    until crisp and golden below.
+ 4. Shake, fry 3 min more. Off heat,
+    toss with spices + salt, 30 sec.
+ 5. Water over couscous, cover 5 min,
+    fluff with a fork.
+ 6. Whisk tahini, water, lemon, pinch
+    of salt into a pourable sauce.
+ 7. Chickpeas on couscous; drizzle.
+
+PRO TIP
+ Dry chickpeas + hot uncrowded pan:
+ surface water steams, dry skins fry.
+ Season off-heat; paprika scorches.
+========================================"""
+
+
+def main():
+    print(CARD)
+
 
 if __name__ == "__main__":
     main()
