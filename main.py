@@ -33,7 +33,7 @@ METHOD
     fluff with a fork.
  6. Whisk tahini, water, lemon, pinch
     of salt into a pourable sauce.
- 7. Chickpeas on couscous; drizzle.
+ 7. On couscous; drizzle, add zest.
 
 PRO TIP
  Dry chickpeas + hot uncrowded pan:
